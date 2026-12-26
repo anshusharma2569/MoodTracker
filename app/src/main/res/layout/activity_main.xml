@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F3FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Welcome section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MOODTRACKER"
+            android:textColor="#8065C5"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:letterSpacing="0.12" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Hello, there! 👋"
+            android:textColor="#29213D"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="How are you feeling today?"
+            android:textColor="#777184"
+            android:textSize="16sp" />
+
+        <!-- Mood selection card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/card_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Today's mood"
+                android:textColor="#29213D"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Choose the emotion that describes you."
+                android:textColor="#777184"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:weightSum="5">
+
+                <TextView
+                    android:id="@+id/moodHappy"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:minHeight="65dp"
+                    android:textSize="14sp"
+                    android:text="😊\nHappy"
+                    android:textColor="#51456B"
+
+                     />
+
+                <TextView
+                    android:id="@+id/moodCalm"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:text="😌\nCalm"
+                    android:textColor="#51456B"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/moodSad"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:text="😢\nSad"
+                    android:textColor="#51456B"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/moodAngry"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:text="😠\nAngry"
+                    android:textColor="#51456B"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/moodNeutral"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:text="😐\nOkay"
+                    android:textColor="#51456B"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSaveMood"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Save Today's Mood"
+                android:textAllCaps="false"
+                android:backgroundTint="#8065C5"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- AI Emotion Detection section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/card_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI Mood Detection"
+                android:textColor="#29213D"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Use your camera to estimate your facial expression."
+                android:textColor="#777184"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnDetectMood"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="📷 Detect My Mood"
+                android:textAllCaps="false"
+                android:backgroundTint="#8065C5"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/txtDetectedMood"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Your detected expression will appear here."
+                android:textColor="#777184"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Journal section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Your Journal"
+            android:textColor="#29213D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/journalEntry"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/card_background"
+            android:gravity="top"
+            android:hint="Write about your day..."
+            android:padding="15dp"
+            android:textColor="#29213D"
+            android:textColorHint="#A49DAF"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnSaveJournal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Save Journal Entry"
+            android:textAllCaps="false"
+            android:backgroundTint="#A18AD8"
+            android:textColor="#FFFFFF" />
+
+        <!-- Mood Insights section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/card_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Mood Insights 📊"
+                android:textColor="#29213D"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/moodStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Your mood statistics will appear here."
+                android:textColor="#777184"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/moodTrend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Your weekly mood trend will appear here."
+                android:textColor="#777184"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- History section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Your Mood History"
+            android:textColor="#29213D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/moodHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp"
+            android:text="Your saved moods will appear here."
+            android:textColor="#777184"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/moodFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp"
+            android:text="Your personal mood insight will appear here."
+            android:textColor="#8065C5"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="Take a moment for yourself 💜"
+            android:textColor="#8065C5"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>
